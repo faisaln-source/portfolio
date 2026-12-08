@@ -60,7 +60,9 @@
   @media (max-width: 639px) { #restopos .panel { --p-h: 200px; } }
   .rail__icons { display: flex; gap: 12px; height: 48px; align-items: center; }
   .rail__icons img { width: 40px; height: 40px; }
-  #experience .rows { margin-top: var(--s-7); }
+  #experience .rows { margin-top: var(--s-5); }
+  #experience h2 + .rows { margin-top: var(--s-7); }
+  .edu-head { margin-top: var(--s-6); }
   .rail__row { display: flex; align-items: center; gap: 8px; margin: 24px 0 12px; }
   .rail__row::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--muted); flex: none; }
   .rail__row::after { content: ""; height: 1px; flex: 1; background: var(--line); }
@@ -101,7 +103,7 @@
       <div class="nav__item"><a class="nav__link" href="#clinicdesk">Products</a></div>
       <div class="nav__item"><a class="nav__link" href="#experience">Experience</a></div>
       <div class="nav__item"><a class="nav__link" href="#skills">Skills</a></div>
-      <div class="nav__item"><a class="nav__link" href="Faisal_N_Resume.pdf">Résumé</a></div>
+      <div class="nav__item"><a class="nav__link" href="Faisal_N_Resume.pdf">Resume</a></div>
     </nav>
     <div class="nav__actions">
       <a class="btn btn--primary" href="mailto:nfaisal712@gmail.com">Email Faisal</a>
@@ -119,7 +121,7 @@
         <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Open to full-time roles from December 2026</p>
         <h1 id="hero-h">Full stack developer for Angular, React and Node.js</h1>
         <p class="hero__lead">I'm Faisal, in Trivandrum. Four years on enterprise products at Quest Global and Indapp, then I built RestoPOS and ClinicDesk on my own, end to end.</p>
-        <div class="btn-row"><a class="btn btn--primary" href="mailto:nfaisal712@gmail.com">Email Faisal<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="Faisal_N_Resume.pdf" download>Download résumé</a></div>
+        <div class="btn-row"><a class="btn btn--primary" href="mailto:nfaisal712@gmail.com">Email Faisal<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="Faisal_N_Resume.pdf" download>Download resume</a></div>
       </div>
       <div class="hero__media span-6 start-7" data-ui-pause-host>
         <div class="stage stage--fade-br"><div class="at-corner to-edge" style="--ax:40px;--ay:48px" data-ui-loop role="img" aria-label="RestoPOS online orders window: new orders being prepared and marked ready">
@@ -273,7 +275,7 @@
           </div>
         </article>
         <article class="card card--row card--open span-6">
-          <h3>Desktop updates with rollback</h3>
+          <h3>RestoPOS desktop updates</h3>
           <p>Signed desktop updates back up the database first and keep one step of rollback.</p>
           <div class="panel">
             <div class="stage stage--fade-b"><div class="at-right to-edge" style="--ax:32px;--ay:56px">
@@ -300,17 +302,20 @@
           <h2 id="experience-h">Four years on enterprise products</h2>
           <ul class="rows">
             <li><span class="rows__name">Freelance: RestoPOS and ClinicDesk</span><span class="rows__value">2026</span><p>Sole engineer on both, from requirements to release.</p></li>
-            <li><span class="rows__name">Indapp Software Solutions, Kochi</span><span class="rows__value">2025–26</span><p>Led 5 modules of an Angular admin panel; 35% fewer reported UI issues.</p></li>
-            <li><span class="rows__name">Quest Global, Trivandrum</span><span class="rows__value">2022–25</span><p>Angular and Node.js on CSD and SmartConnect; a test suite that cut regression time by 50%.</p></li>
-            <li><span class="rows__name">Marian Engineering College</span><span class="rows__value">2016–20</span><p>B.Tech in Computer Science, then the Namaste Node.js course.</p></li>
+            <li><span class="rows__name">Indapp Software Solutions, Kochi</span><span class="rows__value">2025–26</span><p>Admin Panel for Indapp: an Angular portal for users, businesses, subscriptions and multilingual content. Led 5 modules.</p></li>
+            <li><span class="rows__name">Quest Global, Trivandrum</span><span class="rows__value">2022–25</span><p>Custom Service Desktop: the Angular and Node.js app field engineers use to diagnose and monitor scanner machines.</p></li>
           </ul>
-          <p><a class="link" href="Faisal_N_Resume.pdf" download>Download the résumé</a></p>
+          <h3 class="t-card edu-head">Education</h3>
+          <ul class="rows">
+            <li><span class="rows__name">B.Tech, Computer Science · Marian Engineering College</span><span class="rows__value">2016–20</span></li>
+            <li><span class="rows__name">Namaste Node.js · NamasteDev</span><span class="rows__value">Certificate</span></li>
+          </ul>
         </div>
         <div class="frame frame--split span-6 start-7" data-ui-pause-host>
-          <div class="stage stage--fade-b"><div class="at-corner to-edge" style="--ax:40px;--ay:40px" data-ui-loop role="img" aria-label="Faisal's résumé, its Quest Global section with results marked">
+          <div class="stage stage--fade-b"><div class="at-corner to-edge" style="--ax:40px;--ay:40px" data-ui-loop role="img" aria-label="Faisal's resume, its Quest Global section with results marked">
             <div class="ui ui-doc" data-ui="doc">
               <article class="ui-doc__page">
-                <div class="ui-doc__label">Faisal N, résumé</div>
+                <div class="ui-doc__label">Faisal N, resume</div>
                 <div class="ui-doc__title">Senior Software Engineer, Quest Global</div>
                 <div class="ui-doc__text">Built an automated test platform: Jasmine and Karma unit tests at <mark class="ui-doc__mark is-on">80%+ coverage</mark> and a Cypress suite of 30+ flows.</div>
                 <div class="ui-doc__text">Optimised Angular components and lazy loading, <mark class="ui-doc__mark" data-kind="Result" data-msg="Initial page load down by 30%." data-where="CSD and SmartConnect">reducing initial page load</mark> across both products.</div>
@@ -366,7 +371,7 @@
           <p class="footer__lede">Full stack developer in Trivandrum</p>
         </div>
         <div class="span-2 footer__col"><h3>Products</h3><ul><li><a href="#clinicdesk">ClinicDesk</a></li><li><a href="#restopos">RestoPOS</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Experience</h3><ul><li><a href="#experience">Work history</a></li><li><a href="Faisal_N_Resume.pdf" download>Résumé</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Experience</h3><ul><li><a href="#experience">Work history</a></li><li><a href="Faisal_N_Resume.pdf" download>Resume</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Skills</h3><ul><li><a href="#skills">Stack</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Elsewhere</h3><ul><li><a href="https://github.com/faisaln-source">GitHub</a></li><li><a href="https://linkedin.com/in/faisal-n4998">LinkedIn</a></li></ul></div>
       </div>
