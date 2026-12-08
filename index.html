@@ -77,6 +77,16 @@
     .contact-row { width: 100%; }
     .contact-row > .btn { flex: 1 1 100%; }
   }
+  .skill-chips { display: none; }
+  @media (max-width: 639px) {
+    main > section:is(#about, #experience, #restopos) { min-height: 0 !important; }
+    #skills { min-height: 0 !important; height: auto !important; }
+    #skills .wrap > .fill { flex: none; }
+    .desk-only { display: none !important; }
+    #skills .frame--split { display: none; }
+    .skill-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: var(--s-5); padding: 0; list-style: none; }
+    .skill-chips li { padding: 6px 12px; border: 1px solid var(--line-strong); border-radius: 999px; font-size: 14px; }
+  }
   .edu-head { margin-top: var(--s-6); }
   #experience .frame--split, #skills .frame--split { align-self: start; height: auto; max-height: 640px; }
   @media (min-width: 1024px) { #experience .frame--split { position: sticky; top: 96px; } }
@@ -249,6 +259,7 @@
           <h2 id="skills-h">The stack I ship with</h2>
           <p class="t-lead">Angular, React and TypeScript on the front, Node.js, Express and .NET behind them, with PostgreSQL, MongoDB, MySQL and SQLite for data, tested with Jasmine, Karma and Cypress, and deployed on AWS.</p>
           <p>I work with ChatGPT, Claude, Gemini and Antigravity for faster coding, debugging and testing.</p>
+          <ul class="skill-chips"><li>Angular</li><li>React</li><li>TypeScript</li><li>JavaScript</li><li>RxJS</li><li>Node.js</li><li>Express</li><li>.NET 10 / WPF</li><li>PostgreSQL</li><li>MongoDB</li><li>MySQL</li><li>SQLite</li><li>Jasmine</li><li>Karma</li><li>Cypress</li><li>AWS</li><li>Git</li><li>Jenkins</li></ul>
         </div>
         <div class="frame frame--split span-6 start-7" data-ui-pause-host>
           <div class="stage stage--fade-b"><div class="at-right to-edge" style="--ax:40px;--ay:56px" data-ui-loop>
@@ -361,7 +372,7 @@
         <article class="card card--row card--open span-6">
           <h3>Kitchen printer support</h3>
           <p>ESC/POS printing over USB and Bluetooth, with additions marked on the ticket.</p>
-          <div class="panel">
+          <div class="desk-only panel">
             <div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:340px;--ay:40px">
               <div class="ui ui-panel ui-checks" data-ui="checklist">
                 <div class="ui-checks__head"><div class="ui-title">Table 4 · Dine-in</div><span class="ui-spacer"></span><div class="ui-meta" data-checks-count>2 of 4</div></div>
@@ -379,7 +390,7 @@
         <article class="card card--row card--open span-6">
           <h3>RestoPOS desktop updates</h3>
           <p>Signed desktop updates back up the database first and keep one step of rollback.</p>
-          <div class="panel">
+          <div class="desk-only panel">
             <div class="stage stage--fade-b"><div class="at-right to-edge" style="--ax:32px;--ay:56px">
               <div class="ui ui-panel ui-toggles" data-ui="toggles">
                 <div class="ui-head"><div class="ui-title">App updates</div><span class="ui-spacer"></span><div class="ui-meta" data-tg-count>3 of 4 on</div></div>
