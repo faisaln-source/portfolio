@@ -62,6 +62,9 @@
   .rail__icons img { width: 40px; height: 40px; }
   #experience .rows { margin-top: var(--s-5); }
   #experience h2 + .rows { margin-top: var(--s-7); }
+  .proj-label { color: var(--muted); text-transform: none; letter-spacing: 0; margin-bottom: calc(-1 * var(--s-3)); }
+  main > section#about { height: auto; min-height: 0; }
+  #about .stats { align-self: end; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .edu-head { margin-top: var(--s-6); }
   #experience .frame--split, #skills .frame--split { align-self: start; height: auto; max-height: 640px; }
   @media (min-width: 1024px) { #experience .frame--split { position: sticky; top: 96px; } }
@@ -69,6 +72,7 @@
     #experience .rows > li { grid-template-columns: minmax(0, 1fr); }
     #experience .rows__value { grid-row: 2; grid-column: 1; justify-self: start; text-align: left; white-space: nowrap; color: var(--muted); font-size: .9em; }
     #experience .frame--split { display: none; }
+    #experience .wrap > .fill { flex: none; }
   }
   .rail__row { display: flex; align-items: center; gap: 8px; margin: 24px 0 12px; }
   .rail__row::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--muted); flex: none; }
@@ -107,9 +111,10 @@
     <a class="skip-link" href="#top">Skip to content</a>
     <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Faisal N</a>
     <nav class="nav__links" aria-label="Main">
-      <div class="nav__item"><a class="nav__link" href="#clinicdesk">Products</a></div>
+      <div class="nav__item"><a class="nav__link" href="#about">About</a></div>
       <div class="nav__item"><a class="nav__link" href="#experience">Experience</a></div>
       <div class="nav__item"><a class="nav__link" href="#skills">Skills</a></div>
+      <div class="nav__item"><a class="nav__link" href="#clinicdesk">Projects</a></div>
       <div class="nav__item"><a class="nav__link" href="Faisal_N_Resume.pdf">Resume</a></div>
     </nav>
     <div class="nav__actions">
@@ -167,9 +172,86 @@
     </div></div>
   </section>
 
+  <section class="section" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="span-6">
+          <h2 id="about-h">About me</h2>
+          <p class="t-lead">I'm a full stack developer with four years on enterprise Angular, React and Node.js products at Quest Global and Indapp Software Solutions.</p>
+          <p>I care about software that holds up after release: tested, fast to load and easy for the next engineer to change. In 2026 I built two products on my own, RestoPOS for restaurants and ClinicDesk for dental clinics, taking each from requirements to a shipped app.</p>
+        </div>
+        <dl class="stats span-5 start-8">
+          <div><dt>Years on enterprise products</dt><dd class="t-stat">4+</dd></div>
+          <div><dt>Unit test coverage at Quest Global</dt><dd class="t-stat">80%+</dd></div>
+          <div><dt>Faster initial page load</dt><dd class="t-stat">30%</dd></div>
+          <div><dt>Products built end to end</dt><dd class="t-stat">2</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experience" aria-labelledby="experience-h">
+    <div class="wrap">
+      <div class="grid fill">
+        <div class="span-5">
+          <h2 id="experience-h">Four years on enterprise products</h2>
+          <ul class="rows">
+            <li><span class="rows__name">Freelance Full Stack Developer · RestoPOS and ClinicDesk</span><span class="rows__value">May 2026 – Oct 2026</span><p>Sole engineer on both, from requirements to release. ClinicDesk adds FDI tooth charting, a DICOM/CBCT viewer and AES-256-GCM encrypted backups.</p></li>
+            <li><span class="rows__name">Sr. Software Engineer Level III · Indapp Software Solutions, Kochi</span><span class="rows__value">Oct 2025 – Apr 2026</span><p>Admin portal for users, businesses, subscriptions and multilingual content. Led 5+ feature modules, shipped 8+ enhancements per sprint, cut reported UI issues by 35% and component load time by 20%.</p></li>
+            <li><span class="rows__name">Senior Software Engineer · Quest Global, Trivandrum</span><span class="rows__value">May 2022 – Sep 2025</span><p>Custom Service Desktop and SmartConnect, used by field engineers to diagnose scanner machines. Built 80%+ unit test coverage and 30+ Cypress flows, cut initial page load by 30% and the bug backlog by 25%, integrated 10+ REST APIs.</p></li>
+          </ul>
+          <h3 class="t-card edu-head">Education</h3>
+          <ul class="rows">
+            <li><span class="rows__name">B.Tech, Computer Science · Marian Engineering College</span><span class="rows__value">2016 – 2020</span></li>
+            <li><span class="rows__name">Namaste Node.js · NamasteDev</span><span class="rows__value">Certificate</span></li>
+          </ul>
+        </div>
+        <div class="frame frame--split span-6 start-7" data-ui-pause-host>
+          <div class="stage stage--fade-b"><div class="at-corner to-edge" style="--ax:40px;--ay:40px" data-ui-loop role="img" aria-label="Faisal's resume, its Quest Global section with results marked">
+            <div class="ui ui-doc" data-ui="doc">
+              <article class="ui-doc__page">
+                <div class="ui-doc__label">Faisal N, resume</div>
+                <div class="ui-doc__title">Senior Software Engineer, Quest Global</div>
+                <div class="ui-doc__text">Built an automated test platform: Jasmine and Karma unit tests at <mark class="ui-doc__mark is-on">80%+ coverage</mark> and a Cypress suite of 30+ flows.</div>
+                <div class="ui-doc__text">Optimised Angular components and lazy loading, <mark class="ui-doc__mark" data-kind="Result" data-msg="Initial page load down by 30%." data-where="CSD and SmartConnect">reducing initial page load</mark> across both products.</div>
+                <div class="ui-doc__text">Integrated 10+ REST APIs with Angular HttpClient and RxJS; ran CI/CD with Perforce, Git and Jenkins.</div>
+                <div class="ui-doc__text">Deployed on AWS, with EC2 for hosting and S3 for static files.</div>
+              </article>
+              <aside class="ui-doc__note ui-panel is-on" aria-live="polite">
+                <div class="ui-doc__kind"><span class="ui-doc__dot"></span><span data-doc-kind>Result</span></div>
+                <div class="ui-doc__msg" data-doc-msg>Regression testing time cut by 50%.</div>
+                <div class="ui-doc__where" data-doc-where>Quest Global, May 2022 to Sep 2025</div>
+              </aside>
+            </div>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-inverse" id="skills" data-moment="iris-opens" aria-labelledby="skills-h">
+    <div class="wrap">
+      <div class="grid fill">
+        <div class="span-5">
+          <h2 id="skills-h">The stack I ship with</h2>
+          <p class="t-lead">Angular, React and TypeScript on the front, Node.js, Express and .NET behind them, with PostgreSQL, MongoDB, MySQL and SQLite for data, tested with Jasmine, Karma and Cypress, and deployed on AWS.</p>
+          <p>I work with ChatGPT, Claude, Gemini and Antigravity for faster coding, debugging and testing.</p>
+        </div>
+        <div class="frame frame--split span-6 start-7" data-ui-pause-host>
+          <div class="stage stage--fade-b"><div class="at-right to-edge" style="--ax:40px;--ay:56px" data-ui-loop>
+            <div class="ui ui-panel ui-apps" data-ui="integrations">
+              <div class="ui-head"><div class="ui-title">Faisal's stack</div><span class="ui-spacer"></span><div class="ui-meta" data-apps-count>6 in use</div></div>
+              <ul class="ui-apps__list"><li class="ui-app is-on"><span class="ui-logo ui-logo--sm"><img src="assets/icons/angular-icon.svg" data-icon="logos:angular-icon" alt=""></span><span class="ui-app__text"><span class="ui-app__name">Angular</span><span class="ui-app__sub">Admin panels, RxJS, HttpClient</span></span><span class="ui-app__state"><span class="ui-chip ui-app__on">In use</span></span></li><li class="ui-app is-on"><span class="ui-logo ui-logo--sm"><img src="assets/icons/react.svg" data-icon="logos:react" alt=""></span><span class="ui-app__text"><span class="ui-app__name">React</span><span class="ui-app__sub">RestoPOS counter and owner app</span></span><span class="ui-app__state"><span class="ui-chip ui-app__on">In use</span></span></li><li class="ui-app is-on"><span class="ui-logo ui-logo--sm"><img src="assets/icons/nodejs-icon.svg" data-icon="logos:nodejs-icon" alt=""></span><span class="ui-app__text"><span class="ui-app__name">Node.js</span><span class="ui-app__sub">Express APIs with JWT auth</span></span><span class="ui-app__state"><span class="ui-chip ui-app__on">In use</span></span></li><li class="ui-app is-on"><span class="ui-logo ui-logo--sm"><img src="assets/icons/postgresql.svg" data-icon="logos:postgresql" alt=""></span><span class="ui-app__text"><span class="ui-app__name">PostgreSQL</span><span class="ui-app__sub">RestoPOS data through Prisma</span></span><span class="ui-app__state"><span class="ui-chip ui-app__on">In use</span></span></li><li class="ui-app is-on"><span class="ui-logo ui-logo--sm"><img src="assets/icons/dotnet.svg" data-icon="logos:dotnet" alt=""></span><span class="ui-app__text"><span class="ui-app__name">.NET 10</span><span class="ui-app__sub">ClinicDesk on WPF and SQLite</span></span><span class="ui-app__state"><span class="ui-chip ui-app__on">In use</span></span></li><li class="ui-app is-on"><span class="ui-logo ui-logo--sm"><img src="assets/icons/aws.svg" data-icon="logos:aws" alt=""></span><span class="ui-app__text"><span class="ui-app__name">AWS</span><span class="ui-app__sub">EC2 hosting and S3 storage</span></span><span class="ui-app__state"><span class="ui-chip ui-app__on">In use</span></span></li></ul>
+            </div>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
   <section class="section" id="clinicdesk" aria-labelledby="clinicdesk-h">
     <div class="wrap">
       <div class="grid">
+        <p class="span-12 t-small proj-label">Projects I built on my own</p>
         <h2 id="clinicdesk-h" class="span-5">ClinicDesk runs a dental clinic offline</h2>
         <p class="span-6 start-7">A Windows app in C#, .NET 10, WPF and SQLite. Patients, bookings, consultations and payments in one flow, records encrypted with AES-256-GCM.</p>
       </div>
@@ -302,64 +384,6 @@
     </div>
   </section>
 
-  <section class="section" id="experience" style="--hm: 2" aria-labelledby="experience-h">
-    <div class="wrap">
-      <div class="grid fill">
-        <div class="span-5">
-          <h2 id="experience-h">Four years on enterprise products</h2>
-          <ul class="rows">
-            <li><span class="rows__name">Freelance Full Stack Developer · RestoPOS and ClinicDesk</span><span class="rows__value">May 2026 – Oct 2026</span><p>Sole engineer on both, from requirements to release. ClinicDesk adds FDI tooth charting, a DICOM/CBCT viewer and AES-256-GCM encrypted backups.</p></li>
-            <li><span class="rows__name">Sr. Software Engineer Level III · Indapp Software Solutions, Kochi</span><span class="rows__value">Oct 2025 – Apr 2026</span><p>Admin portal for users, businesses, subscriptions and multilingual content. Led 5+ feature modules, shipped 8+ enhancements per sprint, cut reported UI issues by 35% and component load time by 20%.</p></li>
-            <li><span class="rows__name">Senior Software Engineer · Quest Global, Trivandrum</span><span class="rows__value">May 2022 – Sep 2025</span><p>Custom Service Desktop and SmartConnect, used by field engineers to diagnose scanner machines. Built 80%+ unit test coverage and 30+ Cypress flows, cut initial page load by 30% and the bug backlog by 25%, integrated 10+ REST APIs.</p></li>
-          </ul>
-          <h3 class="t-card edu-head">Education</h3>
-          <ul class="rows">
-            <li><span class="rows__name">B.Tech, Computer Science · Marian Engineering College</span><span class="rows__value">2016 – 2020</span></li>
-            <li><span class="rows__name">Namaste Node.js · NamasteDev</span><span class="rows__value">Certificate</span></li>
-          </ul>
-        </div>
-        <div class="frame frame--split span-6 start-7" data-ui-pause-host>
-          <div class="stage stage--fade-b"><div class="at-corner to-edge" style="--ax:40px;--ay:40px" data-ui-loop role="img" aria-label="Faisal's resume, its Quest Global section with results marked">
-            <div class="ui ui-doc" data-ui="doc">
-              <article class="ui-doc__page">
-                <div class="ui-doc__label">Faisal N, resume</div>
-                <div class="ui-doc__title">Senior Software Engineer, Quest Global</div>
-                <div class="ui-doc__text">Built an automated test platform: Jasmine and Karma unit tests at <mark class="ui-doc__mark is-on">80%+ coverage</mark> and a Cypress suite of 30+ flows.</div>
-                <div class="ui-doc__text">Optimised Angular components and lazy loading, <mark class="ui-doc__mark" data-kind="Result" data-msg="Initial page load down by 30%." data-where="CSD and SmartConnect">reducing initial page load</mark> across both products.</div>
-                <div class="ui-doc__text">Integrated 10+ REST APIs with Angular HttpClient and RxJS; ran CI/CD with Perforce, Git and Jenkins.</div>
-                <div class="ui-doc__text">Deployed on AWS, with EC2 for hosting and S3 for static files.</div>
-              </article>
-              <aside class="ui-doc__note ui-panel is-on" aria-live="polite">
-                <div class="ui-doc__kind"><span class="ui-doc__dot"></span><span data-doc-kind>Result</span></div>
-                <div class="ui-doc__msg" data-doc-msg>Regression testing time cut by 50%.</div>
-                <div class="ui-doc__where" data-doc-where>Quest Global, May 2022 to Sep 2025</div>
-              </aside>
-            </div>
-          </div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section ground-inverse" id="skills" data-moment="iris-opens" aria-labelledby="skills-h">
-    <div class="wrap">
-      <div class="grid fill">
-        <div class="span-5">
-          <h2 id="skills-h">The stack I ship with</h2>
-          <p class="t-lead">Angular, React and TypeScript on the front, Node.js, Express and .NET behind them, with PostgreSQL, MongoDB, MySQL and SQLite for data, tested with Jasmine, Karma and Cypress, and deployed on AWS.</p>
-          <p>I work with ChatGPT, Claude, Gemini and Antigravity for faster coding, debugging and testing.</p>
-        </div>
-        <div class="frame frame--split span-6 start-7" data-ui-pause-host>
-          <div class="stage stage--fade-b"><div class="at-right to-edge" style="--ax:40px;--ay:56px" data-ui-loop>
-            <div class="ui ui-panel ui-apps" data-ui="integrations">
-              <div class="ui-head"><div class="ui-title">Faisal's stack</div><span class="ui-spacer"></span><div class="ui-meta" data-apps-count>6 in use</div></div>
-              <ul class="ui-apps__list"><li class="ui-app is-on"><span class="ui-logo ui-logo--sm"><img src="assets/icons/angular-icon.svg" data-icon="logos:angular-icon" alt=""></span><span class="ui-app__text"><span class="ui-app__name">Angular</span><span class="ui-app__sub">Admin panels, RxJS, HttpClient</span></span><span class="ui-app__state"><span class="ui-chip ui-app__on">In use</span></span></li><li class="ui-app is-on"><span class="ui-logo ui-logo--sm"><img src="assets/icons/react.svg" data-icon="logos:react" alt=""></span><span class="ui-app__text"><span class="ui-app__name">React</span><span class="ui-app__sub">RestoPOS counter and owner app</span></span><span class="ui-app__state"><span class="ui-chip ui-app__on">In use</span></span></li><li class="ui-app is-on"><span class="ui-logo ui-logo--sm"><img src="assets/icons/nodejs-icon.svg" data-icon="logos:nodejs-icon" alt=""></span><span class="ui-app__text"><span class="ui-app__name">Node.js</span><span class="ui-app__sub">Express APIs with JWT auth</span></span><span class="ui-app__state"><span class="ui-chip ui-app__on">In use</span></span></li><li class="ui-app is-on"><span class="ui-logo ui-logo--sm"><img src="assets/icons/postgresql.svg" data-icon="logos:postgresql" alt=""></span><span class="ui-app__text"><span class="ui-app__name">PostgreSQL</span><span class="ui-app__sub">RestoPOS data through Prisma</span></span><span class="ui-app__state"><span class="ui-chip ui-app__on">In use</span></span></li><li class="ui-app is-on"><span class="ui-logo ui-logo--sm"><img src="assets/icons/dotnet.svg" data-icon="logos:dotnet" alt=""></span><span class="ui-app__text"><span class="ui-app__name">.NET 10</span><span class="ui-app__sub">ClinicDesk on WPF and SQLite</span></span><span class="ui-app__state"><span class="ui-chip ui-app__on">In use</span></span></li><li class="ui-app is-on"><span class="ui-logo ui-logo--sm"><img src="assets/icons/aws.svg" data-icon="logos:aws" alt=""></span><span class="ui-app__text"><span class="ui-app__name">AWS</span><span class="ui-app__sub">EC2 hosting and S3 storage</span></span><span class="ui-app__state"><span class="ui-chip ui-app__on">In use</span></span></li></ul>
-            </div>
-          </div></div>
-        </div>
-      </div>
-    </div>
-  </section>
 </main>
 
 <footer class="footer closing" id="contact" aria-labelledby="close-h">
