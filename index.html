@@ -65,6 +65,17 @@
   .proj-label { color: var(--muted); text-transform: none; letter-spacing: 0; margin-bottom: calc(-1 * var(--s-3)); }
   main > section#about { height: auto; min-height: 0; }
   #about .stats { align-self: end; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #about h2 + .t-lead { margin-top: var(--s-4); }
+  #about .t-lead + p { margin-top: var(--s-4); }
+  .contact-row { display: flex; flex-wrap: wrap; gap: var(--s-3); }
+  @media (max-width: 639px) {
+    :root { --padt: 80px; --padb: 32px; }
+    #skills .frame--split { --ratio: 185%; }
+    #skills .stage--fade-b { -webkit-mask: none; mask: none; }
+    .close__word { display: none; }
+    .contact-row { width: 100%; }
+    .contact-row > .btn { flex: 1 1 100%; }
+  }
   .edu-head { margin-top: var(--s-6); }
   #experience .frame--split, #skills .frame--split { align-self: start; height: auto; max-height: 640px; }
   @media (min-width: 1024px) { #experience .frame--split { position: sticky; top: 96px; } }
@@ -391,7 +402,7 @@
     <div class="closing__cta close--word">
       <div class="section-head--split">
         <div><h2 id="close-h">Hiring a full stack developer?</h2><p class="t-lead">Send the role, and I'll reply the same day.</p></div>
-        <a class="btn btn--primary" href="mailto:nfaisal712@gmail.com">Email Faisal<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+        <div class="contact-row"><a class="btn btn--primary" href="mailto:nfaisal712@gmail.com">Email Faisal<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="https://linkedin.com/in/faisal-n4998">LinkedIn</a><a class="btn btn--secondary" href="tel:+917012080365">Call +91 70120 80365</a></div>
       </div>
       <p class="close__word" aria-hidden="true">Faisal N</p>
     </div>
@@ -401,8 +412,8 @@
           <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Faisal N</a>
           <p class="footer__lede">Full stack developer in Trivandrum</p>
         </div>
-        <div class="span-2 footer__col"><h3>Products</h3><ul><li><a href="#clinicdesk">ClinicDesk</a></li><li><a href="#restopos">RestoPOS</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Experience</h3><ul><li><a href="#experience">Work history</a></li><li><a href="Faisal_N_Resume.pdf" download>Resume</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Projects</h3><ul><li><a href="#clinicdesk">ClinicDesk</a></li><li><a href="#restopos">RestoPOS</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Experience</h3><ul><li><a href="#about">About</a></li><li><a href="#experience">Work history</a></li><li><a href="Faisal_N_Resume.pdf" download>Resume</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Skills</h3><ul><li><a href="#skills">Stack</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Elsewhere</h3><ul><li><a href="https://github.com/faisaln-source">GitHub</a></li><li><a href="https://linkedin.com/in/faisal-n4998">LinkedIn</a></li></ul></div>
       </div>
