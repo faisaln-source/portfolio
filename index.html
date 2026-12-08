@@ -65,6 +65,7 @@
   .proj-label { color: var(--muted); text-transform: none; letter-spacing: 0; margin-bottom: calc(-1 * var(--s-3)); }
   main > section#about { height: auto; min-height: 0; }
   #about .stats { align-self: end; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .about__photo { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; margin-bottom: var(--s-5); border: 1px solid var(--line); }
   #about h2 + .t-lead { margin-top: var(--s-4); }
   #about .t-lead + p { margin-top: var(--s-4); }
   .contact-row { display: flex; flex-wrap: wrap; gap: var(--s-3); }
@@ -187,6 +188,7 @@
     <div class="wrap">
       <div class="grid">
         <div class="span-6">
+          <img class="about__photo" src="assets/faisal.jpg" width="480" height="480" alt="Faisal N" loading="lazy">
           <h2 id="about-h">About me</h2>
           <p class="t-lead">I'm a full stack developer with four years on enterprise Angular, React and Node.js products at Quest Global and Indapp Software Solutions.</p>
           <p>I care about software that holds up after release: tested, fast to load and easy for the next engineer to change. In 2026 I built two products on my own, RestoPOS for restaurants and ClinicDesk for dental clinics, taking each from requirements to a shipped app.</p>
