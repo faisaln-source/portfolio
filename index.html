@@ -63,6 +63,13 @@
   #experience .rows { margin-top: var(--s-5); }
   #experience h2 + .rows { margin-top: var(--s-7); }
   .edu-head { margin-top: var(--s-6); }
+  #experience .frame--split, #skills .frame--split { align-self: start; height: auto; max-height: 640px; }
+  @media (min-width: 1024px) { #experience .frame--split { position: sticky; top: 96px; } }
+  @media (max-width: 639px) {
+    #experience .rows > li { grid-template-columns: minmax(0, 1fr); }
+    #experience .rows__value { grid-row: 2; grid-column: 1; justify-self: start; text-align: left; white-space: nowrap; color: var(--muted); font-size: .9em; }
+    #experience .frame--split { display: none; }
+  }
   .rail__row { display: flex; align-items: center; gap: 8px; margin: 24px 0 12px; }
   .rail__row::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--muted); flex: none; }
   .rail__row::after { content: ""; height: 1px; flex: 1; background: var(--line); }
